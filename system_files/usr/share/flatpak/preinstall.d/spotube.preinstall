@@ -1,0 +1,3 @@
+[Flatpak Preinstall org.spotube.spotube]
+Branch=stable
+IsRuntime=false
